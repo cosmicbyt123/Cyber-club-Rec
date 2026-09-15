@@ -18,7 +18,6 @@ export function Contact() {
     const [state, setState] = useState<
         'idle' | 'sending' | 'done' | 'error'
     >('idle');
-
     const handleSubmit = async (
         e: React.FormEvent<HTMLFormElement>
     ) => {
