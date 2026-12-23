@@ -59,6 +59,15 @@ export const studentCoordinators: TeamMember[] = [
     },
     {
         id: 'S04',
+        name: 'Ch. Pranitha',
+        role: 'Operations Head',
+        category: 'student',
+        department: 'CSE-Cyber Security',
+        year: '3rd year',
+        image: '/images/pranitha2.jpeg'
+    },
+    {
+        id: 'S05',
         name: 'Y. Lahari',
         role: 'Joint Secretary',
         category: 'student',
@@ -67,12 +76,30 @@ export const studentCoordinators: TeamMember[] = [
         image: '/images/lahari.jpeg'
     },
     {
-        id: 'S05',
+        id: 'S06',
         name: 'Veera Prakash',
         role: 'Treasurer',
         category: 'student',
         department: 'CSE-Cyber Security',
         year: '3rd year',
         image: '/images/veera.jpeg'
+    },
+    {
+        id: 'S07',
+        name: 'K. Karun',
+        role: 'Media',
+        category: 'student',
+        department: 'CSE-Cyber Security',
+        year: '3rd year',
+        image: '/images/karun.jpeg'
+    },
+    {
+        id: 'S08',
+        name: 'Gautham',
+        role: 'Media',
+        category: 'student',
+        department: 'CSE-Cyber Security',
+        year: '3rd year',
+        image: '/images/gautham.jpeg'
     }
 ];
