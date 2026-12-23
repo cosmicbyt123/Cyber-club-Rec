@@ -64,7 +64,7 @@ export const studentCoordinators: TeamMember[] = [
         category: 'student',
         department: 'CSE-Cyber Security',
         year: '3rd year',
-        image: '/images/pranitha2.jpeg'
+        image: '/images/pranitha.jpeg'
     },
     {
         id: 'S05',
