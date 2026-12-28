@@ -16,8 +16,8 @@ export const facultyCoordinators: TeamMember[] = [
         name: 'Dr. K. Usha Bala',
         role: 'Head of the Department',
         category: 'faculty',
-        department: 'CSE — Cyber Security',
-        image: ''
+        department: 'CSE — Cyber Security and IOT',
+        image: '/images/ushamam.jpg'
     },
     {
         id: 'F02',
@@ -101,5 +101,14 @@ export const studentCoordinators: TeamMember[] = [
         department: 'CSE-Cyber Security',
         year: '3rd year',
         image: '/images/gautham.jpeg'
+    },
+    {
+        id: 'S09',
+        name: 'T. Shyam Sai',
+        role: 'Operations',
+        category: 'student',
+        department: 'CSE-Cyber Security',
+        year: '3rd year',
+        image: '/images/shyam.jpeg'
     }
 ];
