@@ -16,7 +16,7 @@ export const facultyCoordinators: TeamMember[] = [
         name: 'Dr. K. Usha Bala',
         role: 'Head of the Department',
         category: 'faculty',
-        department: 'CSE — Cyber Security and IOT',
+        department: 'Department of CSC and IOT',
         image: '/images/ushamam.jpg'
     },
     {
@@ -24,7 +24,7 @@ export const facultyCoordinators: TeamMember[] = [
         name: 'Mr. R. Raakesh Kumar',
         role: 'Faculty Coordinator',
         category: 'faculty',
-        department: 'CSE — Cyber Security',
+        department: 'Department - CSC',
         image: '/images/raakeshsir.jpeg'
     }
 ];
@@ -35,7 +35,7 @@ export const studentCoordinators: TeamMember[] = [
         name: 'S.V. Sai Deepansh',
         role: 'President',
         category: 'student',
-        department: 'CSE-Cyber Security',
+        department: 'Department - CSC',
         year: '3rd year',
         image: '/images/deepansh.jpeg'
     },
@@ -44,7 +44,7 @@ export const studentCoordinators: TeamMember[] = [
         name: 'M. Bharadwaj',
         role: 'Vice President',
         category: 'student',
-        department: 'CSE-Cyber Security',
+        department: 'Department - CSC',
         year: '3rd year',
         image: '/images/bharadwaj.png'
     },
@@ -53,7 +53,7 @@ export const studentCoordinators: TeamMember[] = [
         name: 'Neelesh Sahu',
         role: 'Secretary',
         category: 'student',
-        department: 'CSE-Cyber Security',
+        department: 'Department - CSC',
         year: '3rd year',
         image: '/images/neelesh.jpeg'
     },
@@ -62,7 +62,7 @@ export const studentCoordinators: TeamMember[] = [
         name: 'Ch. Pranitha',
         role: 'Operations Head',
         category: 'student',
-        department: 'CSE-Cyber Security',
+        department: 'Department - CSC',
         year: '3rd year',
         image: '/images/pranitha.jpeg'
     },
@@ -71,7 +71,7 @@ export const studentCoordinators: TeamMember[] = [
         name: 'Y. Lahari',
         role: 'Joint Secretary',
         category: 'student',
-        department: 'CSE-Cyber Security',
+        department: 'Department - CSC',
         year: '3rd year',
         image: '/images/lahari.jpeg'
     },
@@ -80,7 +80,7 @@ export const studentCoordinators: TeamMember[] = [
         name: 'Veera Prakash',
         role: 'Treasurer',
         category: 'student',
-        department: 'CSE-Cyber Security',
+        department: 'Department - CSC',
         year: '3rd year',
         image: '/images/veera.jpeg'
     },
@@ -89,7 +89,7 @@ export const studentCoordinators: TeamMember[] = [
         name: 'K. Karun',
         role: 'Media',
         category: 'student',
-        department: 'CSE-Cyber Security',
+        department: 'Department - CSC',
         year: '3rd year',
         image: '/images/karun.jpeg'
     },
@@ -98,7 +98,7 @@ export const studentCoordinators: TeamMember[] = [
         name: 'Gautham',
         role: 'Media',
         category: 'student',
-        department: 'CSE-Cyber Security',
+        department: 'Department - CSC',
         year: '3rd year',
         image: '/images/gautham.jpeg'
     },
@@ -107,7 +107,7 @@ export const studentCoordinators: TeamMember[] = [
         name: 'T. Shyam Sai',
         role: 'Operations',
         category: 'student',
-        department: 'CSE-Cyber Security',
+        department: 'Department - CSC',
         year: '3rd year',
         image: '/images/shyam.jpeg'
     }
