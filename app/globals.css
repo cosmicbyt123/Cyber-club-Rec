@@ -186,3 +186,73 @@ h1, h2, h3, h4, .content-section h2 {
   object-fit: contain;
   display: block;
 }
+
+/* === MOBILE RESPONSIVE AUDIT FIXES === */
+html,
+body,
+main {
+  overflow-x: clip;
+}
+
+@media (max-width: 900px) {
+  .hero {
+    min-height: auto;
+  }
+  .hero-copy {
+    padding: 130px 6% 240px;
+  }
+  .hero-copy .hero-description {
+    max-width: 100%;
+  }
+  .hero h1 {
+    font-size: clamp(2.5rem, 11vw, 3.75rem);
+    line-height: 1.02;
+  }
+  .filter-tabs button {
+    min-height: 44px;
+  }
+}
+
+@media (max-width: 640px) {
+  .identity {
+    top: 20px;
+    left: 5%;
+    right: 5%;
+    font-size: 16px;
+    gap: 10px;
+  }
+  .identity small {
+    font-size: 10px;
+  }
+  .logo-placeholder {
+    width: 48px !important;
+    height: 48px !important;
+  }
+  .hero-copy {
+    padding: 110px 5% 200px;
+  }
+  .content-section {
+    padding: 60px 5%;
+  }
+  .domain-node {
+    position: static !important;
+    transform: none !important;
+    width: 100%;
+    min-height: 52px;
+    text-align: left;
+  }
+  .primary-button {
+    min-height: 48px;
+    padding: 12px 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .tools-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  .network-map {
+    grid-template-columns: 1fr;
+  }
+}
